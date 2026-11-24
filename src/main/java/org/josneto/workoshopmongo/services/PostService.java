@@ -5,6 +5,9 @@ import org.josneto.workoshopmongo.repository.PostRepository;
 import org.josneto.workoshopmongo.services.exception.ObjectNotFoundException;
 import org.springframework.stereotype.Service;
 
+import java.time.Instant;
+import java.time.LocalDate;
+import java.time.ZoneId;
 import java.util.List;
 import java.util.Optional;
 
@@ -24,5 +27,9 @@ public class PostService {
 
     public List<Post> findByTitle(String title){
         return repository.searchTitle(title);
+    }
+
+    public List<Post> fullSearch(String text, LocalDate minDate, LocalDate maxDate){
+        return repository.fullSearch(text, minDate, maxDate);
     }
 }
