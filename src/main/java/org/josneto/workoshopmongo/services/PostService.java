@@ -5,9 +5,7 @@ import org.josneto.workoshopmongo.repository.PostRepository;
 import org.josneto.workoshopmongo.services.exception.ObjectNotFoundException;
 import org.springframework.stereotype.Service;
 
-import java.time.Instant;
 import java.time.LocalDate;
-import java.time.ZoneId;
 import java.util.List;
 import java.util.Optional;
 

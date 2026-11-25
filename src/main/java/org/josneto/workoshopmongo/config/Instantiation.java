@@ -6,7 +6,6 @@ import org.josneto.workoshopmongo.dto.AuthorDTO;
 import org.josneto.workoshopmongo.dto.CommentDTO;
 import org.josneto.workoshopmongo.repository.PostRepository;
 import org.josneto.workoshopmongo.repository.UserRepository;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Configuration;
 
@@ -14,7 +13,6 @@ import java.time.LocalDate;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.Arrays;
-import java.util.List;
 
 @Configuration
 public class Instantiation implements CommandLineRunner {
